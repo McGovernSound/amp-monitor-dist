@@ -1,3 +1,11 @@
+Welcome to Amp Monitor!
+
+This program allows users to control and montior d&b amplifiers.
+
+This program currently supports all RJ45 enabled d&b Audiotechnik amplifiers. Support for controlling Meyer Sound Galaxy processors is coming soon.
+
+Any questions or feedback should be sent to McGovernSound@gmail.com
+
 # Stream Deck & Bitfocus Companion Setup Guide
 
 This guide will help you set up your Stream Deck or Bitfocus Companion to control your d&b amplifiers through the Amp Monitor application.
